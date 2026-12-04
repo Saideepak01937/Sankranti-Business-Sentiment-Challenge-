@@ -1,0 +1,59 @@
+
+{
+  "festival": "Sankranthi/Pongal",
+  "year": 2027,
+  "analysis_period": "December 2026 to January 2027",
+  "states": [
+    {
+      "state": "Andhra Pradesh",
+      "festival_name": "Sankranthi",
+      "regions": [
+        {
+          "region_name": "Coastal Andhra",
+          "districts_or_cities": [
+            "Vijayawada",
+            "Guntur",
+            "Krishna",
+            "East Godavari"
+          ],
+          "business_activities": [
+            "Textiles",
+            "Gold",
+            "Groceries",
+            "Sweets",
+            "Agricultural markets"
+          ],
+          "cultural": {
+            "sentiment": "Positive",
+            "confidence": 80,
+            "explanation": "Illustrative festival activity assessment",
+            "evidence": [],
+            "sources": []
+          },
+          "business": {
+            "sentiment": "Neutral",
+            "confidence": 60,
+            "explanation": "Requires verified retail demand evidence",
+            "evidence": [],
+            "sources": []
+          },
+          "harvesting": {
+            "sentiment": "insufficient_evidence",
+            "confidence": 0,
+            "explanation": "Crop arrivals and price evidence not yet collected",
+            "evidence": [],
+            "sources": []
+          }
+        }
+      ],
+      "state_summary": "Illustrative structure only"
+    }
+  ],
+  "overall_cultural_sentiment": "Neutral",
+  "overall_business_sentiment": "Neutral",
+  "overall_harvesting_sentiment": "insufficient_evidence",
+  "business_opportunities": [],
+  "major_risks": [],
+  "data_gaps": [],
+  "final_summary": "Awaiting verified regional research"
+}
